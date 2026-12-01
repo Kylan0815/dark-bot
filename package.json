@@ -5,6 +5,7 @@
   "dependencies": {
     "@whiskeysockets/baileys": "latest",
     "pino": "latest",
-    "sharp": "latest"
+    "sharp": "latest",
+"express": "latest"
   }
 }
