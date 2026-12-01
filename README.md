@@ -3,8 +3,7 @@ const { default: makeWASocket, useMultiFileAuthState, downloadMediaMessage } = r
 const fs = require('fs');
 const pino = require('pino');
 const sharp = require('sharp');
-const OWNER = '4915120205576@s.whatsapp.net';
-
+const OWNER = process.env.PHONE_NUMBER + '@s.whatsapp.net';
 async function start() {
   const { state, saveCreds } = await useMultiFileAuthState('auth');
   const sock = makeWASocket({ auth: state, logger: pino({ level: 'silent' }) });
